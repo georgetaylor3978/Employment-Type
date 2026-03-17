@@ -258,6 +258,7 @@ function buildSelfEmploy() {
     data: { labels: years, datasets },
     options: {
       responsive: true,
+      aspectRatio: 3,
       plugins: {
         legend: { position: 'top', labels: { boxWidth: 12, padding: 14, font: { size: 11 } } },
         tooltip: { ...tooltip, callbacks: { label: ctx => ` ${ctx.dataset.label}: ${ctx.raw.toFixed(1)}K` } },
@@ -317,6 +318,7 @@ function buildTrends() {
     data: { labels: years, datasets },
     options: {
       responsive: true,
+      aspectRatio: 3,
       interaction: { mode: 'index', intersect: false },
       plugins: {
         legend: { position: 'top', labels: { boxWidth: 12, padding: 14, font: { size: 11 } } },
@@ -324,7 +326,11 @@ function buildTrends() {
       },
       scales: {
         x: { grid: { color: 'rgba(255,255,255,0.05)' } },
-        y: { grid: { color: 'rgba(255,255,255,0.05)' }, ticks: { callback: v => v.toLocaleString() + 'K' } }
+        y: {
+          type: 'logarithmic',
+          grid: { color: 'rgba(255,255,255,0.05)' },
+          ticks: { callback: v => v.toLocaleString() + 'K' }
+        }
       }
     }
   });
@@ -360,6 +366,7 @@ function buildYoY() {
     data: { labels: years, datasets },
     options: {
       responsive: true,
+      aspectRatio: 3.5,
       plugins: {
         legend: { position: 'top', labels: { boxWidth: 12, padding: 14, font: { size: 11 } } },
         tooltip: { ...tooltip, callbacks: { label: ctx => ` ${ctx.dataset.label}: ${ctx.raw !== null ? ctx.raw.toFixed(2) + '%' : 'N/A'}` } },
@@ -435,6 +442,7 @@ function buildWomensShare() {
     data: { labels: years, datasets },
     options: {
       responsive: true,
+      aspectRatio: 3,
       interaction: { mode: 'index', intersect: false },
       plugins: {
         legend: { position: 'top', labels: { boxWidth: 12, padding: 12, font: { size: 10 } } },
