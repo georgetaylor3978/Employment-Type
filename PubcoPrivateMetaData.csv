@@ -1,0 +1,100 @@
+﻿"Cube Title","Product Id","CANSIM Id",URL,"Cube Notes","Archive Status",Frequency,"Start Reference Period","End Reference Period","Total number of dimensions"
+"Employment by class of worker, annual","14100027","282-0012","https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410002701",9;20,"CURRENT - a cube available to the public and that is current","Annual","1976-01-01","2025-01-01","4",
+
+"Dimension ID","Dimension name","Dimension Notes","Dimension Definitions"
+"1","Geography",19,""
+"2","Class of worker",,""
+"3","North American Industry Classification System (NAICS)",8,""
+"4","Gender",21;22,""
+
+"Dimension ID","Member Name","Classification Code","Member ID","Parent Member ID",Terminated,"Member Notes","Member Definitions"
+"1","Canada","[11124]","1","","",,
+"1","Newfoundland and Labrador","[10]","2","1","",,
+"1","Prince Edward Island","[11]","3","1","",,
+"1","Nova Scotia","[12]","4","1","",,
+"1","New Brunswick","[13]","5","1","",,
+"1","Quebec","[24]","6","1","",,
+"1","Ontario","[35]","7","1","",,
+"1","Manitoba","[46]","8","1","",,
+"1","Saskatchewan","[47]","9","1","",,
+"1","Alberta","[48]","10","1","",,
+"1","British Columbia","[59]","11","1","",,
+"2","Total employed, all classes of workers","","1","","",,
+"2","Employees","","2","1","",,
+"2","Public sector employees","","3","2","",1,
+"2","Private sector employees","","4","2","",2,
+"2","Self-employed","","5","1","",,
+"2","Self-employed incorporated, with paid help","","6","5","",3,
+"2","Self-employed incorporated, no paid help","","7","5","",4,
+"2","Self-employed unincorporated, with paid help","","8","5","",5,
+"2","Self-employed unincorporated, no paid help","","9","5","",6,
+"2","Unpaid family worker","","10","5","",7,
+"3","Total employed, all industries","","1","","",12,
+"3","Goods-producing sector","","2","1","",13,
+"3","Agriculture","[111-112, 1100, 1151-1152]","3","2","",16,
+"3","Forestry, fishing, mining, quarrying, oil and gas","[21, 113-114, 1153, 2100]","4","2","",17;18,
+"3","Utilities","[22]","5","2","",,
+"3","Construction","[23]","6","2","",,
+"3","Manufacturing","[31-33]","7","2","",,
+"3","Services-producing sector","","8","1","",14,
+"3","Wholesale and retail trade","[41, 44-45]","9","8","",,
+"3","Transportation and warehousing","[48-49]","10","8","",,
+"3","Finance, insurance, real estate, rental and leasing","[52-53]","11","8","",,
+"3","Professional, scientific and technical services","[54]","12","8","",,
+"3","Business, building and other support services","[55-56]","13","8","",10,
+"3","Educational services","[61]","14","8","",,
+"3","Health care and social assistance","[62]","15","8","",,
+"3","Information, culture and recreation","[51, 71]","16","8","",,
+"3","Accommodation and food services","[72]","17","8","",,
+"3","Other services (except public administration)","[81]","18","8","",,
+"3","Public administration","[91]","19","8","",,
+"4","Total - Gender","","1","","",,
+"4","Men+","","2","1","",,
+"4","Women+","","3","1","",,
+
+Symbol Legend
+Description,Symbol
+"not available for a specific reference period","..",
+"less than the limit of detection","<LOD",
+"value rounded to 0 (zero) where there is a meaningful distinction between true zero and the value that was rounded","0s",
+"data quality: excellent","A",
+"data quality: very good","B",
+"data quality: good","C",
+"data quality: acceptable","D",
+"use with caution","E",
+"too unreliable to be published","F",
+"not applicable","...",
+"preliminary","p",
+"revised","r",
+"suppressed to meet the confidentiality requirements of the Statistics Act","x",
+"terminated","t",
+
+"Survey Code","Survey Name"
+"3701","Labour Force Survey"
+
+"Subject Code","Subject Name"
+"14","Labour"
+
+"Note ID",Note
+1,"Those who work for a local, provincial or federal government, for a government service or agency, a crown corporation, or a government funded establishment such as a school (including universities) or hospital."
+2,"Those who work as employees of a private firm or business."
+3,"Working owners of an incorporated business, farm, or professional practice who have employees."
+4,"Working owners of an incorporated business, farm, or professional practice who do not have employees."
+5,"Working owners of a business, farm, or professional practice that is not incorporated and self-employed persons who do not have a business (for example, baby-sitters and newspaper carriers). This group has employees."
+6,"Working owners of a business, farm, or professional practice that is not incorporated and self-employed persons who do not have a business (for example, baby-sitters and newspaper carriers). This group does not have employees."
+7,"Persons who work without pay on a farm or in a business or professional practice owned and operated by another family member living in the same dwelling."
+8,"Industry refers to the general nature of the business carried out by the employer for whom the respondent works (main job only). Industry estimates in this table are based on the 2022 North American Industry Classification System (NAICS)."
+9,"To ensure respondent confidentiality, estimates below a certain threshold are suppressed. For Canada, Quebec, Ontario, Alberta and British Columbia suppression is applied to all data below 1,500. The threshold level for Newfoundland and Labrador, Nova Scotia, New Brunswick, Manitoba and Saskatchewan is 500, while in Prince Edward Island, estimates under 200 are suppressed. For census metropolitan areas (CMAs) and economic regions (ERs), use their respective provincial suppression levels mentioned above. Estimates are based on smaller sample sizes the more detailed the table becomes, which could result in lower data quality."
+10,"Formerly "Management of companies and administrative and other support services"."
+12,"This combines the North American Industry Classification System (NAICS) codes 11 to 91."
+13,"This combines the North American Industry Classification System (NAICS) codes 11 to 33."
+14,"This combines the North American Industry Classification System (NAICS) codes 41 to 91."
+16,"Labour Force Survey (LFS) North American Industry Classification System (NAICS) code exception: add group 1100 - Farming - not elsewhere classified (nec). When the type of farm activity cannot be distinguished between crop and livestock, (for example: mixed farming)."
+17,"Labour Force Survey (LFS) North American Industry Classification System (NAICS) code exception: add group 2100 - Mining - not elsewhere classified (nec). Whenever the type of mining activity cannot be distinguished."
+18,"Also referred to as Natural resources."
+19,"Excluding the territories."
+20,"Starting in 2006, enhancements to the Labour Force Survey data processing system may have introduced a level shift in some estimates, particularly for less common labour force characteristics. Use caution when comparing estimates before and after 2006. For more information, contact statcan.labour-travail.statcan@statcan.gc.ca"
+21,"Gender refers to an individual's personal and social identity as a man, woman or non-binary person (a person who is not exclusively a man or a woman). Some people may not identify with a specific gender and a person's gender may change over time. Gender includes the following concepts: gender identity, which refers to the gender that a person feels internally and individually; gender expression, which refers to the way a person presents their gender, regardless of their gender identity, through body language, aesthetic choices or accessories (for example, clothes, hairstyle and makeup), which may have traditionally been associated with a specific gender. A person's gender may differ from their sex at birth, and from what is indicated on their current identification or legal documents such as their birth certificate, passport or driver's license. LFS started collecting gender of person in 2022. Prior to 2022, LFS only collected information on sex of person (male or female), as declared by the respondent or recorded by the interviewer. The sex variable prior to 2022 and the two-category gender variable since 2022 are combined in this table. Although sex and gender refer to two different concepts, the introduction of gender is not expected to have a significant impact on data analysis and historical comparability, given the small size of the transgender and non-binary populations."
+22,"Given that the non-binary population is small, data aggregation to a two-category gender variable is necessary to protect the confidentiality of responses provided. Individuals in the category “non-binary persons” are distributed into the other two gender categories and are denoted by the “+” symbol. The category “Men+” includes men, as well as some non-binary persons, while the category “Women+” includes women, as well as some non-binary persons."
+
+"Correction ID","Correction Date","Correction Note"

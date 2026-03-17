@@ -1,0 +1,1 @@
+https://www150.statcan.gc.ca/t1/tbl1/en/cv!recreate.action?pid=1410002701&selectedNodeIds=&checkedLevels=0D1,1D3,2D1,3D2&refPeriods=20070101,20250101&dimensionLayouts=layout3,layout3,layout3,layout3,layout2&vectorDisplay=false
